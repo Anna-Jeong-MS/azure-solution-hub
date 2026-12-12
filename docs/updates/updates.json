@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-11T10:46:30.501Z",
+  "generatedAt": "2026-12-12T10:53:02.317Z",
   "source": "https://www.microsoft.com/releasecommunications/api/v2/azure/rss",
-  "translated": false,
-  "translatedBy": null,
+  "translated": true,
+  "translatedBy": "mymemory",
   "items": [
     {
       "title": "Public Preview: PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL",
-      "titleKo": "Public Preview: PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL",
-      "summaryKo": "We’re excited to announce PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL Flexible Server: azure_ai, pg_diskann, Apache AGE, and pgvector. Together, these extensions help you connect to AI models, generate and work with e",
+      "titleKo": "퍼블릭 프리뷰: Azure Database for PostgreSQL의 AI 확장 스택에 대한 PostgreSQL 19 지원",
+      "summaryKo": "Azure Database for PostgreSQL Flexible Server의 AI 확장 스택(azure_ai, pg_diskann, Apache AGE, pgvector)에 대한 PostgreSQL 19 지원을 발표하게 되어 기쁩니다. 이러한 확장 기능을 함께 사용하면 AI 모델에 연결하고, e를 생성하고, e를 사용하여 작업할 수 있습니다.",
       "status": "In preview",
       "category": "Databases",
       "link": "https://azure.microsoft.com/updates?id=582477",
@@ -15,8 +15,8 @@
     },
     {
       "title": "Generally Available: Microsoft Azure now available from new cloud region in Taiwan",
-      "titleKo": "Generally Available: Microsoft Azure now available from new cloud region in Taiwan",
-      "summaryKo": "Microsoft announces the opening of its cloud region in Taiwan to accelerate digital transformation and AI innovation. The Taiwan North region provides Taiwanese customers with local, secure cloud infrastructure, supporting local data residency, low latenc",
+      "titleKo": "일반 제공: Microsoft Azure가 이제 대만의 새로운 클라우드 지역에서 제공됩니다.",
+      "summaryKo": "Microsoft가 디지털 전환과 AI 혁신을 가속화하기 위해 대만에 클라우드 리전을 개설한다고 발표했습니다. 대만 북부 지역은 대만 고객에게 현지 데이터 보관, 짧은 지연 시간을 지원하는 현지 보안 클라우드 인프라를 제공합니다.",
       "status": "Launched",
       "category": "Regions & Datacenters",
       "link": "https://azure.microsoft.com/updates?id=582662",
@@ -24,8 +24,8 @@
     },
     {
       "title": "Generally Available: Post-quantum TLS key exchange for Azure App Service and Azure Functions",
-      "titleKo": "Generally Available: Post-quantum TLS key exchange for Azure App Service and Azure Functions",
-      "summaryKo": "Azure App Service and Azure Functions are rolling out post-quantum TLS protection in public Azure. Compatible TLS 1.3 clients automatically negotiate the hybrid X25519MLKEM768 key exchange, combining classical X25519 with post-quantum ML-KEM-768.The rollo",
+      "titleKo": "일반 제공: Azure App Service 및 Azure Functions를 위한 양자 내성 TLS 키 교환",
+      "summaryKo": "Azure App Service와 Azure Functions는 퍼블릭 Azure에서 양자 내성 TLS 보호 기능을 출시하고 있습니다. 호환되는 TLS 1.3 클라이언트는 기존 X25519와 양자 내성 ML-KEM-768을 결합한 하이브리드 X25519MLKEM768 키 교환을 자동으로 협상합니다.",
       "status": "Launched",
       "category": "Compute",
       "link": "https://azure.microsoft.com/updates?id=582748",
@@ -33,8 +33,8 @@
     },
     {
       "title": "Public Preview: Submit Databricks support cases directly from Azure Databricks workspaces",
-      "titleKo": "Public Preview: Submit Databricks support cases directly from Azure Databricks workspaces",
-      "summaryKo": "Customers who meet the prerequisites can now open a support case with Databricks directly from their Azure Databricks workspace, using the Get support form. The feature is in Public Preview and is currently available in global Azure public regions only. T",
+      "titleKo": "퍼블릭 프리뷰: Azure Databricks 작업 영역에서 직접 Databricks 지원 케이스 제출",
+      "summaryKo": "사전 조건을 충족하는 고객은 이제 지원 받기 양식을 사용하여 Azure Databricks 작업 영역에서 직접 Databricks에 지원 케이스를 개설할 수 있습니다. 이 기능은 공개 프리뷰 단계에 있으며 현재 글로벌 Azure 퍼블릭 리전에서만 사용할 수 있습니다. T",
       "status": "In preview",
       "category": "AI + machine learning",
       "link": "https://azure.microsoft.com/updates?id=582502",
@@ -42,8 +42,8 @@
     },
     {
       "title": "Generally Available: Terraform support for Azure HorizonDB",
-      "titleKo": "Generally Available: Terraform support for Azure HorizonDB",
-      "summaryKo": "Azure HorizonDB adds native support in the Azure Provider for Terraform, enabling you to provision and manage HorizonDB resources using declarative infrastructure-as-code workflows. With this support, you can: Define supported Azure HorizonDB resources",
+      "titleKo": "일반 제공: Azure HorizonDB에 대한 Terraform 지원",
+      "summaryKo": "Azure HorizonDB는 Terraform용 Azure Provider에 네이티브 지원을 추가하여 선언적 Infrastructure-as-Code 워크플로를 사용하여 HorizonDB 리소스를 프로비저닝하고 관리할 수 있도록 합니다. 이 지원을 통해 다음을 수행할 수 있습니다. 지원되는 Azure HorizonDB 리소스 정의",
       "status": "Launched",
       "category": "Databases",
       "link": "https://azure.microsoft.com/updates?id=578291",
