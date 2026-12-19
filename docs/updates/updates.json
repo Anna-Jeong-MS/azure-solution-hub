@@ -1,9 +1,18 @@
 {
-  "generatedAt": "2026-12-18T00:12:27.941Z",
+  "generatedAt": "2026-12-19T00:06:35.196Z",
   "source": "https://www.microsoft.com/releasecommunications/api/v2/azure/rss",
   "translated": true,
   "translatedBy": "mymemory",
   "items": [
+    {
+      "title": "Generally Available: Azure Databricks Private network gateway",
+      "titleKo": "일반 제공: Azure Databricks 사설 네트워크 게이트웨이",
+      "summaryKo": "Azure Databricks용 프라이빗 네트워크 게이트웨이가 이제 정식으로 제공됩니다. Azure Databricks 서버리스 컴퓨팅을 단일 관리형 게이트웨이를 통해 고객의 가상 네트워크(VNet) 및 여기에 연결된 네트워크의 리소스에 연결합니다. 고객은 다음을 수행할 수 있습니다.",
+      "status": "Launched",
+      "category": "AI + machine learning",
+      "link": "https://azure.microsoft.com/updates?id=583590",
+      "date": "2026-12-18T18:22:05.000Z"
+    },
     {
       "title": "Generally Available: Service Tags for Inbound Access Rules in network security perimeter",
       "titleKo": "일반 제공: 네트워크 보안 경계의 인바운드 액세스 규칙에 대한 서비스 태그",
@@ -16,7 +25,7 @@
     {
       "title": "Generally Available: SqlClient | AI Skill for SDS to MDS migration and MDS to latest MDS",
       "titleKo": "일반 제공: SqlClient | SDS에서 MDS로의 마이그레이션 및 MDS에서 최신 MDS로의 마이그레이션을 위한 AI 기술",
-      "summaryKo": "GitHub Copilot, Claude Code, Codex 및 Cursor를 위한 새로운 에이전트 기술은 .NET 애플리케이션을 System.Data.SqlClient에서 Microsoft.Data.SqlClient로 마이그레이션하거나 이전 Microsoft.Data.SqlClient 버전을 업그레이드합니다. 베이스라인을 구축하고 릴리스 노트 변경 사항을",
+      "summaryKo": "GitHub Copilot, Claude Code, Codex 및 Cursor를 위한 새로운 에이전트 스킬이 .NET 애플리케이션을 System.Data.SqlClient에서 Microsoft.Data.SqlClient로 마이그레이션하거나 이전 Microsoft.Data.SqlClient 버전을 업그레이드합니다. 이 기능은 기준선을 구축하고 릴리스 노트 변경 사항을",
       "status": "Launched",
       "category": "Databases",
       "link": "https://azure.microsoft.com/updates?id=583435",
@@ -24,7 +33,7 @@
     },
     {
       "title": "Public Preview: Change Data Capture (CDC) for Azure Database for PostgreSQL elastic clusters",
-      "titleKo": "퍼블릭 프리뷰: Azure Database for PostgreSQL 탄력적 클러스터를 위한 데이터 변경 캡처(CDC)",
+      "titleKo": "퍼블릭 프리뷰: PostgreSQL용 Azure Database 탄력적 클러스터에 대한 데이터 변경 캡처(CDC)",
       "summaryKo": "이제 Azure Database for PostgreSQL의 탄력적 클러스터에서 CDC를 공개 미리 보기로 이용할 수 있습니다. 분산된 PostgreSQL 테이블에서 삽입, 업데이트 및 삭제를 캡처하고 스트리밍할 수 있으므로 다운스트림 시스템이 r 없이 증분 변경 사항을 처리할 수 있습니다.",
       "status": "In preview",
       "category": "Databases",
@@ -33,21 +42,12 @@
     },
     {
       "title": "Generally Available: Measure Synchronization Lag for Azure SQL Database Geo Replicas in the Azure Portal",
-      "titleKo": "일반 제공: Azure 포털에서 Azure SQL Database Geo Replicas의 동기화 지연 측정",
+      "titleKo": "일반 제공: Azure Portal에서 Azure SQL Database Geo 복제본의 동기화 지연 측정",
       "summaryKo": "Azure Monitor에서 *replication_lag_seconds* 지표를 사용하여 보조 데이터베이스가 기본 데이터베이스보다 얼마나 뒤처지는지 확인합니다. 자세히 알아보기.",
       "status": "Launched",
       "category": "Databases",
       "link": "https://azure.microsoft.com/updates?id=583252",
       "date": "2026-12-15T19:03:39.000Z"
-    },
-    {
-      "title": "Generally Available: Azure Database for PostgreSQL storage autogrow for Premium SSD v2",
-      "titleKo": "일반 제공: Premium SSD v2용 Azure Database for PostgreSQL 스토리지 자동 확장",
-      "summaryKo": "이제 Azure Database for PostgreSQL에서 Premium SSD v2에 대한 스토리지 자동 확장을 제공하므로 수동으로 스토리지 크기를 조정하거나 워크로드를 중단하지 않고도 증가하는 데이터 볼륨을 수용할 수 있습니다. 자동화마다 스토리지 용량을 두 배로 늘리는 Premium SSD와는 달리,",
-      "status": "Launched",
-      "category": "Databases",
-      "link": "https://azure.microsoft.com/updates?id=580100",
-      "date": "2026-12-14T18:39:50.000Z"
     }
   ]
 }
