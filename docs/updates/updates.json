@@ -1,9 +1,27 @@
 {
-  "generatedAt": "2026-12-21T00:12:57.062Z",
+  "generatedAt": "2026-12-22T02:33:08.585Z",
   "source": "https://www.microsoft.com/releasecommunications/api/v2/azure/rss",
   "translated": true,
   "translatedBy": "mymemory",
   "items": [
+    {
+      "title": "Generally Available: Vector data type support in mssql-python",
+      "titleKo": "일반 제공: mssql-python의 벡터 데이터 유형 지원",
+      "summaryKo": "mssql-python 1.20.0은 float32 및 float16 벡터, 대량 복사 및 Arrow를 포함한 SQL Server 벡터 데이터 유형에 대한 네이티브 지원을 추가합니다. Python 애플리케이션은 JSON 문자열 대신 네이티브 방식으로 임베딩을 읽고 쓸 수 있으므로 다음과 같은 기능을 위한 기반을 제공합니다.",
+      "status": "Launched",
+      "category": "Databases",
+      "link": "https://azure.microsoft.com/updates?id=583697",
+      "date": "2026-12-21T17:59:04.000Z"
+    },
+    {
+      "title": "Generally Available: Vector data type support in tedious for Node.js",
+      "titleKo": "일반 가용성: Node.js용 Tedious에서 벡터 데이터 유형 지원",
+      "summaryKo": "이제 Node.js용 Tedious 드라이버가 SQL Server 벡터 데이터 유형을 지원합니다. 애플리케이션은 벡터 매개변수를 전송하고 벡터 열을 네이티브로 읽을 수 있으므로 Node.js 및 TypeScript 라이브러리가 Azure SQL Database에서 벡터 검색을 지원할 수 있는 기반을 제공합니다.",
+      "status": "Launched",
+      "category": "Databases",
+      "link": "https://azure.microsoft.com/updates?id=583702",
+      "date": "2026-12-21T17:58:24.000Z"
+    },
     {
       "title": "Generally Available: Azure Databricks Private network gateway",
       "titleKo": "일반 제공: Azure Databricks 사설 네트워크 게이트웨이",
@@ -30,24 +48,6 @@
       "category": "Databases",
       "link": "https://azure.microsoft.com/updates?id=583435",
       "date": "2026-12-17T18:17:28.000Z"
-    },
-    {
-      "title": "Public Preview: Change Data Capture (CDC) for Azure Database for PostgreSQL elastic clusters",
-      "titleKo": "퍼블릭 프리뷰: PostgreSQL용 Azure Database 탄력적 클러스터에 대한 데이터 변경 캡처(CDC)",
-      "summaryKo": "이제 Azure Database for PostgreSQL의 탄력적 클러스터에서 CDC를 공개 미리 보기로 이용할 수 있습니다. 분산된 PostgreSQL 테이블에서 삽입, 업데이트 및 삭제를 캡처하고 스트리밍할 수 있으므로 다운스트림 시스템이 r 없이 증분 변경 사항을 처리할 수 있습니다.",
-      "status": "In preview",
-      "category": "Databases",
-      "link": "https://azure.microsoft.com/updates?id=571509",
-      "date": "2026-12-17T16:34:18.000Z"
-    },
-    {
-      "title": "Generally Available: Measure Synchronization Lag for Azure SQL Database Geo Replicas in the Azure Portal",
-      "titleKo": "일반 제공: Azure 포털에서 Azure SQL Database Geo 복제본의 동기화 지연 측정",
-      "summaryKo": "Azure Monitor에서 *replication_lag_seconds* 지표를 사용하여 보조 데이터베이스가 기본 데이터베이스보다 얼마나 뒤처지는지 확인합니다. 자세히 알아보기.",
-      "status": "Launched",
-      "category": "Databases",
-      "link": "https://azure.microsoft.com/updates?id=583252",
-      "date": "2026-12-15T19:03:39.000Z"
     }
   ]
 }
