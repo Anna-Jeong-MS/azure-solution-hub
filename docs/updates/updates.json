@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-23T01:02:58.586Z",
+  "generatedAt": "2026-12-24T01:10:35.450Z",
   "source": "https://www.microsoft.com/releasecommunications/api/v2/azure/rss",
-  "translated": false,
-  "translatedBy": null,
+  "translated": true,
+  "translatedBy": "mymemory",
   "items": [
     {
       "title": "Generally Available: Vector data type support in mssql-python",
-      "titleKo": "Generally Available: Vector data type support in mssql-python",
-      "summaryKo": "mssql-python 1.20.0 adds native support for the SQL Server vector data type, including float32 and float16 vectors, bulk copy, and Arrow. Python applications can read and write embeddings natively instead of as JSON strings, giving them the foundation for",
+      "titleKo": "일반 제공: mssql-python의 벡터 데이터 유형 지원",
+      "summaryKo": "mssql-python 1.20.0은 float32 및 float16 벡터, 대량 복사 및 Arrow를 포함한 SQL Server 벡터 데이터 유형에 대한 네이티브 지원을 추가합니다. Python 애플리케이션은 JSON 문자열 대신 네이티브 방식으로 임베딩을 읽고 쓸 수 있으므로 다음과 같은 기능을 위한 기반을 제공합니다.",
       "status": "Launched",
       "category": "Databases",
       "link": "https://azure.microsoft.com/updates?id=583697",
@@ -15,8 +15,8 @@
     },
     {
       "title": "Generally Available: Vector data type support in tedious for Node.js",
-      "titleKo": "Generally Available: Vector data type support in tedious for Node.js",
-      "summaryKo": "The tedious driver for Node.js now supports the SQL Server vector data type. Applications can send vector parameters and read vector columns natively, giving Node.js and TypeScript libraries the foundation to support vector search on Azure SQL Database an",
+      "titleKo": "일반 가용성: Node.js용 Tedious의 벡터 데이터 유형 지원",
+      "summaryKo": "이제 Node.js용 Tedious 드라이버가 SQL Server 벡터 데이터 유형을 지원합니다. 애플리케이션은 벡터 매개변수를 전송하고 벡터 열을 네이티브 방식으로 읽을 수 있으므로 Node.js 및 TypeScript 라이브러리가 Azure SQL Database에서 벡터 검색을 지원할 수 있는 기반을 제공합니다.",
       "status": "Launched",
       "category": "Databases",
       "link": "https://azure.microsoft.com/updates?id=583702",
@@ -24,8 +24,8 @@
     },
     {
       "title": "Generally Available: Azure Databricks Private network gateway",
-      "titleKo": "Generally Available: Azure Databricks Private network gateway",
-      "summaryKo": "Private network gateway for Azure Databricks is now generally available. It connects Azure Databricks serverless compute to resources in a customer's virtual network (VNet), and to networks connected to it, through a single managed gateway. Customers can",
+      "titleKo": "일반 제공: Azure Databricks 사설 네트워크 게이트웨이",
+      "summaryKo": "Azure Databricks용 프라이빗 네트워크 게이트웨이가 이제 정식으로 제공됩니다. 이 게이트웨이는 Azure Databricks 서버리스 컴퓨팅을 단일 관리형 게이트웨이를 통해 고객의 가상 네트워크(VNet) 및 여기에 연결된 네트워크의 리소스에 연결합니다. 고객은 다음을 수행할 수 있습니다.",
       "status": "Launched",
       "category": "AI + machine learning",
       "link": "https://azure.microsoft.com/updates?id=583590",
@@ -33,8 +33,8 @@
     },
     {
       "title": "Generally Available: Service Tags for Inbound Access Rules in network security perimeter",
-      "titleKo": "Generally Available: Service Tags for Inbound Access Rules in network security perimeter",
-      "summaryKo": "Announcing the GA of 'Service Tags as inbound rules' support for third-party (3P) customers in Azure network security perimeter. Service Tags support for Third-Party (3P) resources in Azure network security perimeter is now generally available. This capab",
+      "titleKo": "일반 제공: 네트워크 보안 경계의 인바운드 액세스 규칙에 대한 서비스 태그",
+      "summaryKo": "Azure 네트워크 보안 경계에서 서드 파티(3P) 고객을 위한 '인바운드 규칙으로서의 서비스 태그' 지원의 GA를 발표합니다. Azure 네트워크 보안 경계 내의 서드 파티(3P) 리소스에 대한 서비스 태그 지원이 이제 정식으로 제공됩니다. 이 기능은",
       "status": "Launched",
       "category": "Networking",
       "link": "https://azure.microsoft.com/updates?id=583641",
@@ -42,8 +42,8 @@
     },
     {
       "title": "Generally Available: SqlClient | AI Skill for SDS to MDS migration and MDS to latest MDS",
-      "titleKo": "Generally Available: SqlClient | AI Skill for SDS to MDS migration and MDS to latest MDS",
-      "summaryKo": "A new agent skill for GitHub Copilot, Claude Code, Codex, and Cursor migrates .NET applications from System.Data.SqlClient to Microsoft.Data.SqlClient, or upgrades older Microsoft.Data.SqlClient versions. It builds a baseline, maps release-note changes to",
+      "titleKo": "일반 제공: SqlClient | SDS에서 MDS로의 마이그레이션 및 MDS에서 최신 MDS로의 마이그레이션을 위한 AI 기술",
+      "summaryKo": "GitHub Copilot, Claude Code, Codex 및 Cursor를 위한 새로운 에이전트 기술은 .NET 애플리케이션을 System.Data.SqlClient에서 Microsoft.Data.SqlClient로 마이그레이션하거나 이전 Microsoft.Data.SqlClient 버전을 업그레이드합니다. 이 기능은 기준선을 구축하고 릴리스 노트 변경 사항을",
       "status": "Launched",
       "category": "Databases",
       "link": "https://azure.microsoft.com/updates?id=583435",
