@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T00:22:44.472Z",
+  "generatedAt": "2026-12-28T00:35:58.228Z",
   "source": "https://www.microsoft.com/releasecommunications/api/v2/azure/rss",
   "count": 214,
   "items": [
@@ -14,8 +14,8 @@
     },
     {
       "title": "Generally Available: Vector data type support in tedious for Node.js",
-      "titleKo": "일반 가용성: Node.js용 Tedious에서 벡터 데이터 유형 지원",
-      "summaryKo": "이제 Node.js용 Tedious 드라이버가 SQL Server 벡터 데이터 유형을 지원합니다. 애플리케이션은 벡터 매개변수를 전송하고 벡터 열을 네이티브로 읽을 수 있으므로 Node.js 및 TypeScript 라이브러리가 Azure SQL Database에서 벡터 검색을 지원할 수 있는 기반을 제공합니다.",
+      "titleKo": "일반 제공: Node.js용 Tedious에서 벡터 데이터 유형 지원",
+      "summaryKo": "이제 Node.js용 Tedious 드라이버가 SQL Server 벡터 데이터 유형을 지원합니다. 애플리케이션은 벡터 파라미터를 전송하고 벡터 열을 네이티브로 읽을 수 있으므로 Node.js 및 TypeScript 라이브러리가 Azure SQL Database에서 벡터 검색을 지원할 수 있는 기반을 제공합니다.",
       "status": "Launched",
       "category": "Databases",
       "link": "https://azure.microsoft.com/updates?id=583702",
@@ -23,7 +23,7 @@
     },
     {
       "title": "Generally Available: Azure Databricks Private network gateway",
-      "titleKo": "일반 제공: Azure Databricks 사설 네트워크 게이트웨이",
+      "titleKo": "일반 제공: Azure Databricks 전용 네트워크 게이트웨이",
       "summaryKo": "Azure Databricks용 프라이빗 네트워크 게이트웨이가 이제 정식으로 제공됩니다. 이 게이트웨이는 Azure Databricks 서버리스 컴퓨팅을 단일 관리형 게이트웨이를 통해 고객의 가상 네트워크(VNet) 및 여기에 연결된 네트워크의 리소스에 연결합니다. 고객은 다음을 수행할 수 있습니다.",
       "status": "Launched",
       "category": "AI + machine learning",
